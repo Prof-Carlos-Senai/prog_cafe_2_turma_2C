@@ -21,8 +21,13 @@ btn_cadastrar.addEventListener('click', (e)=>{
         headers: { 'Content-Type':'application/json'},
         body: JSON.stringify(valores) 
     })
-    .then()
-    .then()
-    .catch()
+    .then(res => res.json())
+    .then(dados => {
+        console.log(dados)
+        resposta.innerHTML = `${dados.message} <br>`
+    })
+    .catch((err)=>{
+        console.error('Erro ao cadastrar os dados!',err)
+    })
 
 })
