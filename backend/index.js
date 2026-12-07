@@ -6,6 +6,8 @@ const conn = require('./db/conn')
 const PORT = 3000
 const hostname = 'localhost'
 
+require('./models/rel')
+
 const clienteController = require('./controller/cliente.controller')
 
 
@@ -16,6 +18,7 @@ app.use(cors())
 // -------------------------------
 
 app.post('/cliente', clienteController.cadastrar)
+app.get('/cliente/:id', clienteController.consultar)
 
 app.get('/', (req,res)=>{
     res.status(200).json({message: 'Aplicação Rodando!!'})

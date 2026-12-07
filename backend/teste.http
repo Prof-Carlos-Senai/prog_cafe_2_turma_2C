@@ -7,8 +7,12 @@ POST http://localhost:3000/cliente
 Content-Type: application/json
 
 {
-    "nome": "nome",
-    "email": "email",
-    "cpf": "cpf",
-    "telefone": "telefone",
+    "nome": "Ana",
+    "email": "ana@gmail.com",
+    "cpf": "123.456.789-12",
+    "telefone": " 48-98877-6655"
 }
+
+### teste do cadastro do cliente
+GET http://localhost:3000/cliente/4
+Content-Type: application/json
