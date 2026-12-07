@@ -1,0 +1,14 @@
+### teste do servidor
+GET http://localhost:3000/
+Content-Type: application/json
+
+### teste do cadastro do cliente
+POST http://localhost:3000/cliente
+Content-Type: application/json
+
+{
+    "nome": "nome",
+    "email": "email",
+    "cpf": "cpf",
+    "telefone": "telefone",
+}
